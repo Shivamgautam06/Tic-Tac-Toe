@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<div class="ttt">
+  <h2>Tic Tac Toe</h2>
+
+  <div class="mode-row">
+    <button class="mtab on" id="pvp-tab" onclick="setMode('pvp')">2 Player</button>
+    <button class="mtab"    id="ai-tab"  onclick="setMode('ai')">vs AI</button>
+  </div>
+
+  <div class="scores">
+    <div class="sc" id="lx">X <span id="sx">0</span></div>
+    <div class="sc">Draw <span id="sd">0</span></div>
+    <div class="sc" id="lo">O <span id="so">0</span></div>
+  </div>
+
+  <div class="status" id="status">X's turn</div>
+  <div class="grid"   id="grid"></div>
+
+  <div class="btns">
+    <button onclick="newGame()">New game</button>
+    <button onclick="resetAll()">Reset scores</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
